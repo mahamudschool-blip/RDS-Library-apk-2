@@ -1,0 +1,6 @@
+{
+  "name": "RDS Library App Builder",
+  "description": "Android WebView APK project generator, animated splash launcher, and PWA wrapper for RDS Library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
